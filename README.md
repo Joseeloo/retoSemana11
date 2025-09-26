@@ -39,22 +39,21 @@ retoSemana11/
 <nav class="navbar">
   <button class="hamburger">&#9776;</button>
   <ul class="menu">
-    <li><a href="#">Inicio</a></li>
-    <li><a href="#">Semana</a></li>
-    <li><a href="#">Galería</a></li>
-    <li><a href="#">Contacto</a></li>
+    <li><a href="#texto">Texto</a></li>
+    <li><a href="#imagen">Imagen</a></li>
+    <li><a href="#video">Video</a></li>
   </ul>
 </nav>
 <main class="content">
-  <div class="column column-texto">
+  <div id="texto" class="column column-texto">
     <h2>Italia: Historia, Cultura y Encanto</h2>
     <p>Italia es un país situado en el sur de Europa, conocido por su rica historia...</p>
   </div>
-  <div class="column column-imagen">
+  <div id="imagen" class="column column-imagen">
     <h2>Mapa de Italia</h2>
     <img src="./assets/img/mapaItalia.jpg" alt="Mapa de Italia" width="100%" />
   </div>
-  <div class="column column-video">
+  <div id="video" class="column column-video">
     <h2>Las Vistas de Italia</h2>
     <iframe src="https://www.youtube.com/embed/qDaLSX16VTM" allowfullscreen></iframe>
   </div>
